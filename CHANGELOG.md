@@ -1,5 +1,11 @@
 # Changelog — CircuitLibre
 
+## v0.12.0 — 2026-12-11
+
+- Ajout du changement de thème depuis l'accueil, avec thème personnalisé et thème clair.
+- Mise à jour Android (`versionCode 42`) et Windows (`CircuitLibre-0.12.0.msi`).
+- Publication des binaires testés Android et Windows.
+
 ## v0.10.0 — 2026-12-06
 
 ### Nouveautés & Améliorations

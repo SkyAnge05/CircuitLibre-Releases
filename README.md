@@ -1,5 +1,7 @@
 # CircuitLibre — Releases officielles (Android & Windows)
 
+**Version publiée : `v0.12.0`** — Android (`versionCode 42`) et Windows (`CircuitLibre-0.12.0.msi`).
+
 **CircuitLibre** est une application de visualisation, d'inspection et de simulation électronique **100 % locale** pour projets **KiCad 6+** (`.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_prl`) sur **Android** et **Windows Desktop**.
 
 - **Télécharger la dernière version :** [GitHub Releases](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest)
