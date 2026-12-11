@@ -4,7 +4,7 @@
 
 - Android : `versionName = 0.12.0`, `versionCode = 42`.
 - Windows Desktop : `packageVersion = 0.12.0`.
-- Tag Git prévu : `v0.12.0`.
+- Tag Git publié : `v0.12.0` dans `CircuitLibre-Android`.
 
 La version aligne les identifiants Android/Desktop, les User-Agent réseau, la documentation de sécurité et les artefacts de publication. Elle inclut aussi le fallback sécurisé de résolution des modèles 3D KiCad lorsqu’une empreinte ne contient pas de bloc `(model ...)` explicite.
 
@@ -32,7 +32,7 @@ Commandes exécutées avec succès :
 ## 3. Artefacts
 
 - APK Android release local : `app/build/outputs/apk/release/app-release-unsigned.apk` (`8 999 018` octets). Aucun keystore de publication n’était configuré dans l’environnement ; l’APK doit être signé avec les variables `CIRCUITLIBRE_KEYSTORE_*` avant distribution utilisateur.
-- Installateur Windows : `desktop/build/compose/binaries/main/msi/CircuitLibre-0.12.0.msi` (`70 979 744` octets).
+- Installateur Windows : `desktop/build/compose/binaries/main/msi/CircuitLibre-0.12.0.msi` (`70 987 936` octets).
 
 ## 4. Documentation externe consultée
 

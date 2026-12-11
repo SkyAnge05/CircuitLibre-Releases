@@ -6,8 +6,8 @@ Seule la dernière version publiée sur [GitHub Releases](https://github.com/Sky
 
 | Version | Statut | Plateformes |
 |---|---|---|
-| `0.10.0` (et suivantes) | Prise en charge | Android, Windows Desktop |
-| `<= 0.9.6` | Non maintenue | Android, Windows Desktop |
+| `0.12.0` (et suivantes) | Prise en charge | Android, Windows Desktop |
+| `<= 0.11.0` | Non maintenue | Android, Windows Desktop |
 
 ---
 
