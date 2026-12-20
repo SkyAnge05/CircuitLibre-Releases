@@ -14,9 +14,12 @@
 
 ## Fonctionnalités principales
 
-- **Visualiseur Schéma & PCB KiCad 6+** : rendu vectoriel fluide, couches cuivre/sérigraphie/masque, vue Recto/Verso avec redressement des textes, inspection de nets et composants.
-- **Vue 3D (.wrl / .glb)** : inspection 3D de la carte (OpenGL ES sur Android, Skia/Skiko sur Windows) avec téléchargement manuel à la demande des modèles 3D officiels KiCad.
-- **Banc de test & Simulation électrique** : analyse d'alimentation (`FAST_MNA` + `ngspice`), carte thermique des tensions sur le PCB, badges de tension, sonde interactive et oscilloscope.
+- **Visualiseur Schéma & PCB KiCad 6+** : rendu vectoriel fluide, couches cuivre/sérigraphie/masque, vue Recto/Verso avec redressement des textes, rotation par pas de 90°, et inspection de nets/composants.
+- **Bibliothèque & Composants** : vue unifiée (Symboles • Empreintes • Modèles 3D) avec comparateur d'empreintes 2D superposées/côte à côte et résolveur intelligent des familles de composants 3D.
+- **Vue 3D (.wrl / .glb)** : inspection 3D de la carte avec perçages et découpes réelles (OpenGL ES sur Android, Skia/Skiko sur Windows), et génération procédurale de +16 familles de composants.
+- **Banc de test & Simulation électrique** : analyse d'alimentation (FAST_MNA + 
+gspice natif), carte thermique des tensions, badges de tension, sonde interactive et oscilloscope.
+- **Personnalisation & Export** : support bilingue (Français/Anglais), thèmes dynamiques (Clair/Sombre), UI adaptative multi-formats (Mobiles, Tablettes, PC), et sauvegarde/restauration de profils (JSON).
 - **100 % local & sans télémétrie** : vos fichiers KiCad ne quittent jamais votre appareil et ne sont jamais modifiés en place.
 
 ---
@@ -40,6 +43,7 @@
 - Les binaires sont distribués gratuitement pour un usage personnel, étudiant et professionnel. Le nom et le logo **CircuitLibre** restent réservés à l'auteur.
 - Les bibliothèques open-source embarquées (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) restent soumises à leurs licences respectives, détaillées dans [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 - CircuitLibre n'est affilié ni à KiCad ni à aucune application commerciale tierce.
+
 
 
 
