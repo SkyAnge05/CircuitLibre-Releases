@@ -39,8 +39,8 @@ gspice natif), carte thermique des tensions, badges de tension, sonde interactiv
 
 ## Droits & licences
 
-- Ce dépôt public héberge uniquement la documentation utilisateur, le suivi des bugs et les binaires officiels de **CircuitLibre**. Le code source complet de l'application est maintenu en privé par l'auteur (**Nelen Nathan · `@SkyAnge05`**).
-- Les binaires sont distribués gratuitement pour un usage personnel, étudiant et professionnel. Le nom et le logo **CircuitLibre** restent réservés à l'auteur.
+- Ce dépôt public héberge la documentation utilisateur, le suivi des bugs et les binaires officiels de **CircuitLibre**. L'application est distribuée sous licence **CC BY-NC 4.0** (Creative Commons Attribution - Pas d'Utilisation Commerciale 4.0 International).
+- Les binaires sont distribués gratuitement pour un usage personnel, étudiant, éducatif et non commercial. Tout usage commercial est interdit sans autorisation préalable de l'auteur (**Nelen Nathan · `@SkyAnge05`**).
 - Les bibliothèques open-source embarquées (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) restent soumises à leurs licences respectives, détaillées dans [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 - CircuitLibre n'est affilié ni à KiCad ni à aucune application commerciale tierce.
 
