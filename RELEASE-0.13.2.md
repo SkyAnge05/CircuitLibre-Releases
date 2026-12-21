@@ -1,5 +1,7 @@
 # Rapport de Release CircuitLibre v0.13.2
 
+🌐 **Langue / Language :** [🇫🇷 Français](./RELEASE-0.13.2.md) | [🇬🇧 Read in English](./RELEASE-0.13.2.en.md)
+
 **Version :** 0.13.2  
 **Code Version :** 45  
 **Date :** 21 Décembre 2026  
