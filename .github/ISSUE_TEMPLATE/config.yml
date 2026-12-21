@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Politique de sécurité & Signalement privé
+    url: https://github.com/SkyAnge05/CircuitLibre-Releases/security/policy
+    about: Consulter notre politique de sécurité et signaler une vulnérabilité.
+  - name: 📖 Documentation & Notes de version
+    url: https://github.com/SkyAnge05/CircuitLibre-Releases#readme
+    about: Lire la documentation complète et consulter l'historique des versions.
