@@ -1,5 +1,7 @@
 # Code de conduite — CircuitLibre
 
+[![Language](https://img.shields.io/badge/language-English-blue.svg)](./CODE_OF_CONDUCT.en.md)
+
 ## Notre engagement
 
 Dans l'intérêt de favoriser un environnement ouvert et accueillant, nous nous engageons à faire de la participation à **CircuitLibre** une expérience exempte de harcèlement pour tout le monde, quel que soit l'âge, la taille corporelle, le handicap, l'appartenance ethnique, l'identité et l'expression de genre, le niveau d'expérience, la nationalité, l'apparence physique, la race, la religion ou l'orientation sexuelle.

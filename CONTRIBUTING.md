@@ -1,5 +1,7 @@
 # Guide de contribution — CircuitLibre
 
+[![Language](https://img.shields.io/badge/language-English-blue.svg)](./CONTRIBUTING.en.md)
+
 Merci de votre intérêt pour **CircuitLibre** ! Ce guide vous explique comment signaler des bugs, proposer des améliorations et contribuer au projet.
 
 ---
