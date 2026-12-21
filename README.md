@@ -1,6 +1,6 @@
 ﻿# CircuitLibre — Releases officielles (Android & Windows)
 
-**Version publiée : `v0.13.1`** — Android (`versionCode 44`) et Windows (`CircuitLibre-0.13.1.msi`).
+**Version publiée : `v0.13.2`** — Android (`versionCode 45`) et Windows (`CircuitLibre-0.13.2.msi`).
 
 **CircuitLibre** est une application de visualisation, d'inspection et de simulation électronique **100 % locale** pour projets **KiCad 6+** (`.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_prl`) sur **Android** et **Windows Desktop**.
 
@@ -17,8 +17,8 @@
 - **Visualiseur Schéma & PCB KiCad 6+** : rendu vectoriel fluide, couches cuivre/sérigraphie/masque, vue Recto/Verso avec redressement des textes, rotation par pas de 90°, et inspection de nets/composants.
 - **Bibliothèque & Composants** : vue unifiée (Symboles • Empreintes • Modèles 3D) avec comparateur d'empreintes 2D superposées/côte à côte et résolveur intelligent des familles de composants 3D.
 - **Vue 3D (.wrl / .glb)** : inspection 3D de la carte avec perçages et découpes réelles (OpenGL ES sur Android, Skia/Skiko sur Windows), et génération procédurale de +16 familles de composants.
-- **Banc de test & Simulation électrique** : analyse d'alimentation (FAST_MNA + 
-gspice natif), carte thermique des tensions, badges de tension, sonde interactive et oscilloscope.
+- **Banc de test & Simulation électrique** : analyse d'alimentation (FAST_MNA + ngspice natif), carte thermique des tensions, badges de tension, sonde interactive et oscilloscope.
+- **Centre de Diagnostic Global & Observabilité** : console de diagnostic 100 % locale (Android & Windows) avec tampon circulaire de 100 événements, filtrage par sévérité, censure automatique des chemins personnels (`/sdcard/`, `C:\Users\...`), copie rapide et signalement automatisé d'Issues GitHub pré-remplies et sécurisées.
 - **Personnalisation & Export** : support bilingue (Français/Anglais), thèmes dynamiques (Clair/Sombre), UI adaptative multi-formats (Mobiles, Tablettes, PC), et sauvegarde/restauration de profils (JSON).
 - **100 % local & sans télémétrie** : vos fichiers KiCad ne quittent jamais votre appareil et ne sont jamais modifiés en place.
 
