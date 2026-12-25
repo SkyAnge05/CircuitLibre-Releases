@@ -1,6 +1,6 @@
-﻿# CircuitLibre — Releases officielles (Android & Windows)
+# CircuitLibre — Releases officielles (Android & Windows)
 
-[![Language](https://img.shields.io/badge/language-English-blue.svg)](./README.en.md)
+[![Language](https://img.shields.io/badge/language-English-blue.svg)](./en/README.md)
 
 **Version publiée : `v0.14.0`** — Android (`versionCode 46`) et Windows (`CircuitLibre-0.14.0.msi`).
 

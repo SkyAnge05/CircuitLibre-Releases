@@ -1,6 +1,6 @@
 # Code of Conduct — CircuitLibre
 
-[![Language](https://img.shields.io/badge/language-Français-blue.svg)](./CODE_OF_CONDUCT.md)
+[![Language](https://img.shields.io/badge/language-Français-blue.svg)](../CODE_OF_CONDUCT.md)
 
 ## Our Pledge
 

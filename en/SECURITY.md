@@ -1,6 +1,6 @@
 # Security Policy — CircuitLibre
 
-[![Language](https://img.shields.io/badge/language-Français-blue.svg)](./SECURITY.md)
+[![Language](https://img.shields.io/badge/language-Français-blue.svg)](../SECURITY.md)
 
 ## Supported Versions
 

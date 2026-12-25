@@ -1,6 +1,6 @@
 # Code de conduite — CircuitLibre
 
-[![Language](https://img.shields.io/badge/language-English-blue.svg)](./CODE_OF_CONDUCT.en.md)
+[![Language](https://img.shields.io/badge/language-English-blue.svg)](./en/CODE_OF_CONDUCT.md)
 
 ## Notre engagement
 

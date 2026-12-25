@@ -1,6 +1,6 @@
 # CircuitLibre — Official Releases (Android & Windows)
 
-[![Language](https://img.shields.io/badge/language-Français-blue.svg)](./README.md)
+[![Language](https://img.shields.io/badge/language-Français-blue.svg)](../README.md)
 
 **Published Version: `v0.14.0`** — Android (`versionCode 46`) and Windows (`CircuitLibre-0.14.0.msi`).
 
@@ -9,8 +9,8 @@
 - **Download latest release:** [GitHub Releases](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest)
 - **Report a bug or feature request:** [Open an Issue](https://github.com/SkyAnge05/CircuitLibre-Releases/issues)
 - **Security & Privacy Policy:** [SECURITY.md](./SECURITY.md)
-- **Third-Party Notices & Licenses:** [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
-- **Release Notes:** [CHANGELOG.md](./CHANGELOG.md)
+- **Third-Party Notices & Licenses:** [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)
+- **Release Notes:** [CHANGELOG.md](../CHANGELOG.md)
 
 ---
 
@@ -43,5 +43,5 @@
 
 - This public repository hosts user documentation, bug tracking, and official binaries for **CircuitLibre**. Source code and binaries are distributed under the **PolyForm Noncommercial 1.0.0** license; documentation and examples remain under **CC BY-NC 4.0**.
 - Binaries are distributed free of charge for personal, student, educational, and non-commercial use. Any commercial use is strictly prohibited without prior authorization from the author (**Nelen Nathan · `@SkyAnge05`**).
-- Embedded open-source libraries (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) remain subject to their respective licenses detailed in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
+- Embedded open-source libraries (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) remain subject to their respective licenses detailed in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
 - CircuitLibre is not affiliated with KiCad or any third-party commercial application.

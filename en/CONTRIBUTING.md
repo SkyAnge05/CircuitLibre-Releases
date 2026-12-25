@@ -1,6 +1,6 @@
 # Contributing Guidelines — CircuitLibre
 
-[![Language](https://img.shields.io/badge/language-Français-blue.svg)](./CONTRIBUTING.md)
+[![Language](https://img.shields.io/badge/language-Français-blue.svg)](../CONTRIBUTING.md)
 
 Thank you for your interest in **CircuitLibre**! This guide explains how to report bugs, suggest new features, and contribute to the project.
 
@@ -34,10 +34,10 @@ Suggestions and feature requests are welcome!
 
 ## 🛡️ Security & Privacy Policy
 
-If you discover a security vulnerability, please review our [SECURITY.md](./SECURITY.en.md) policy for responsible disclosure guidelines.
+If you discover a security vulnerability, please review our [SECURITY.md](./SECURITY.md) policy for responsible disclosure guidelines.
 
 ---
 
 ## 📜 License
 
-By submitting issues or feedback to this repository, you agree that your contributions will be governed by the project's license ([CC BY-NC 4.0](./LICENSE)).
+By submitting issues or feedback to this repository, you agree that your contributions will be governed by the project's license ([CC BY-NC 4.0](../LICENSE)).
