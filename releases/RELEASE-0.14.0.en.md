@@ -36,6 +36,13 @@ Version **v0.14.0** of CircuitLibre introduces a **HiDPI PCB net label engine** 
 - **Non-blocking persistence & load race protection:** Extracted `ViewerPersistenceHolder` (`300 ms` debounce + `NonCancellable` flush) and `projectEpoch` guard against stale async loads.
 - **Pure JVM `:core` i18n (`CoreLocale`):** Shared FR/EN pin role and category localization across Android and Desktop.
 
+### 🛡️ Anonymous Opt-in Telemetry & Privacy
+- **Disabled by default:** Zero network traffic until the user explicitly enables the toggle in Settings (Android & Windows Desktop).
+- **Monthly rotating hash & 24h cap:** Sends at most **1 ping per 24 hours** containing a monthly rotating `SHA-256` hash (no cross-month correlation), platform, and app version (neutral `CircuitLibre` `User-Agent`, strict HTTPS host allowlist).
+- **Zero sensitive data:** No IP address stored, no GPS location, no KiCad filenames or project contents collected.
+- **Aggregated stats in *About*:** Loaded only when opt-in is enabled, protected by **k-anonymity (≥ 5 devices per country)** and automatic 35-day server-side purge.
+- **Strictly local consent:** Excluded from JSON profile export/import as well as Android backups (`allowBackup="false"`, cloud/D2D rules).
+
 ### 📜 PolyForm Noncommercial 1.0.0 License
 - Source code and binaries are now licensed under **PolyForm Noncommercial 1.0.0** (free for personal, student, educational, and non-commercial use); documentation and examples remain under **CC BY-NC 4.0**.
 
@@ -43,10 +50,10 @@ Version **v0.14.0** of CircuitLibre introduces a **HiDPI PCB net label engine** 
 
 ## 2. Validation & Quality Metrics
 
-* [x] **`:core` Unit Tests:** 249 / 249 PASS
-* [x] **`:app` Unit Tests:** 78 / 78 PASS
+* [x] **`:core` Unit Tests:** 267 / 267 PASS
+* [x] **`:app` Unit Tests:** 81 / 81 PASS
 * [x] **`:desktop` JVM Tests:** 30 / 30 PASS
-* [x] **Total Test Suite:** 357 / 357 PASS (0 failures, 0 regressions)
+* [x] **Total Test Suite:** 378 / 378 PASS (0 failures, 0 regressions)
 * [x] **Android Build (`:app:assembleDebug` / `:app:assembleRelease`):** PASS (`CircuitLibre-0.14.0-release.apk`)
 * [x] **Windows Packaging (`:desktop:packageMsi`):** PASS (`CircuitLibre-0.14.0.msi`)
 

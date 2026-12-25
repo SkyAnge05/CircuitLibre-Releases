@@ -36,6 +36,13 @@ La version **v0.14.0** de CircuitLibre apporte un **moteur de labels PCB HiDPI**
 - **Persistance non bloquante & garde-fou de chargement :** écritures de réglages déportées (`ViewerPersistenceHolder`, debounce `300 ms`, flush `NonCancellable`) et protection `projectEpoch` contre les chargements concurrents.
 - **i18n pur JVM dans `:core` (`CoreLocale`) :** localisation FR/EN des rôles et catégories de broches partagée entre Android et Desktop.
 
+### 🛡️ Télémétrie Anonyme (Opt-in) & Confidentialité
+- **Désactivée par défaut :** zéro trafic réseau tant que l'utilisateur n'active pas explicitement l'interrupteur dans les Paramètres (Android & Windows Desktop).
+- **Hash mensuel rotatif & plafond 24 h :** envoie au maximum **1 ping toutes les 24 h** contenant un hash `SHA-256` rotatif chaque mois (aucune corrélation possible d'un mois à l'autre), la plateforme et la version (`User-Agent` neutre `CircuitLibre`, allowlist HTTPS stricte).
+- **Zéro donnée sensible :** aucune adresse IP stockée, aucune donnée GPS, aucun nom de fichier ni contenu KiCad collecté.
+- **Statistiques agrégées dans *À propos* :** chargées uniquement si l'opt-in est actif, avec seuil de **k-anonymité (≥ 5 appareils par pays)** et purge automatique côté serveur après 35 jours.
+- **Consentement strictement local :** exclu de l'export/import de profil JSON ainsi que des sauvegardes Android (`allowBackup="false"`, règles cloud/D2D).
+
 ### 📜 Licence Officielle PolyForm Noncommercial 1.0.0
 - Le code source et les binaires de CircuitLibre passent sous licence **PolyForm Noncommercial 1.0.0** (usage gratuit personnel, étudiant, éducatif et non commercial) ; la documentation et les exemples restent sous **CC BY-NC 4.0**.
 
@@ -43,10 +50,10 @@ La version **v0.14.0** de CircuitLibre apporte un **moteur de labels PCB HiDPI**
 
 ## 2. Validation & Métriques de Qualité
 
-* [x] **Tests Unitaires `:core` :** 249 / 249 PASS
-* [x] **Tests Unitaires `:app` :** 78 / 78 PASS
+* [x] **Tests Unitaires `:core` :** 267 / 267 PASS
+* [x] **Tests Unitaires `:app` :** 81 / 81 PASS
 * [x] **Tests JVM `:desktop` :** 30 / 30 PASS
-* [x] **Total suite de tests :** 357 / 357 PASS (0 échec, 0 régression)
+* [x] **Total suite de tests :** 378 / 378 PASS (0 échec, 0 régression)
 * [x] **Compilation Android (`:app:assembleDebug` / `:app:assembleRelease`) :** PASS (`CircuitLibre-0.14.0-release.apk`)
 * [x] **Packaging Windows (`:desktop:packageMsi`) :** PASS (`CircuitLibre-0.14.0.msi`)
 
