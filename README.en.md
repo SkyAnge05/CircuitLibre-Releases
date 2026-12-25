@@ -2,7 +2,7 @@
 
 [![Language](https://img.shields.io/badge/language-Français-blue.svg)](./README.md)
 
-**Published Version: `v0.13.2`** — Android (`versionCode 45`) and Windows (`CircuitLibre-0.13.2.msi`).
+**Published Version: `v0.14.0`** — Android (`versionCode 46`) and Windows (`CircuitLibre-0.14.0.msi`).
 
 **CircuitLibre** is a **100% local** electronic inspection, schematic visualization, 2D/3D PCB viewing, SPICE simulation, and BOM tool for **KiCad 6+** projects (`.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_prl`) on **Android** and **Windows Desktop**.
 
@@ -41,7 +41,7 @@
 
 ## Rights & Licensing
 
-- This public repository hosts user documentation, bug tracking, and official binaries for **CircuitLibre**. The application is distributed under the **CC BY-NC 4.0** license (Creative Commons Attribution - NonCommercial 4.0 International).
+- This public repository hosts user documentation, bug tracking, and official binaries for **CircuitLibre**. Source code and binaries are distributed under the **PolyForm Noncommercial 1.0.0** license; documentation and examples remain under **CC BY-NC 4.0**.
 - Binaries are distributed free of charge for personal, student, educational, and non-commercial use. Any commercial use is strictly prohibited without prior authorization from the author (**Nelen Nathan · `@SkyAnge05`**).
 - Embedded open-source libraries (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) remain subject to their respective licenses detailed in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 - CircuitLibre is not affiliated with KiCad or any third-party commercial application.

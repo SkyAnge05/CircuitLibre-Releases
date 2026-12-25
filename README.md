@@ -2,7 +2,7 @@
 
 [![Language](https://img.shields.io/badge/language-English-blue.svg)](./README.en.md)
 
-**Version publiée : `v0.13.2`** — Android (`versionCode 45`) et Windows (`CircuitLibre-0.13.2.msi`).
+**Version publiée : `v0.14.0`** — Android (`versionCode 46`) et Windows (`CircuitLibre-0.14.0.msi`).
 
 **CircuitLibre** est une application de visualisation, d'inspection et de simulation électronique **100 % locale** pour projets **KiCad 6+** (`.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_prl`) sur **Android** et **Windows Desktop**.
 
@@ -41,7 +41,7 @@
 
 ## Droits & licences
 
-- Ce dépôt public héberge la documentation utilisateur, le suivi des bugs et les binaires officiels de **CircuitLibre**. L'application est distribuée sous licence **CC BY-NC 4.0** (Creative Commons Attribution - Pas d'Utilisation Commerciale 4.0 International).
+- Ce dépôt public héberge la documentation utilisateur, le suivi des bugs et les binaires officiels de **CircuitLibre**. Le code source et les binaires sont distribués sous licence **PolyForm Noncommercial 1.0.0** ; la documentation et les exemples restent sous **CC BY-NC 4.0**.
 - Les binaires sont distribués gratuitement pour un usage personnel, étudiant, éducatif et non commercial. Tout usage commercial est interdit sans autorisation préalable de l'auteur (**Nelen Nathan · `@SkyAnge05`**).
 - Les bibliothèques open-source embarquées (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) restent soumises à leurs licences respectives, détaillées dans [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 - CircuitLibre n'est affilié ni à KiCad ni à aucune application commerciale tierce.
