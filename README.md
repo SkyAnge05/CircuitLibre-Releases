@@ -16,13 +16,13 @@
 
 ## Fonctionnalités principales
 
-- **Visualiseur Schéma & PCB KiCad 6+** : rendu vectoriel fluide, couches cuivre/sérigraphie/masque, vue Recto/Verso avec redressement des textes, rotation par pas de 90°, et inspection de nets/composants.
+- **Visualiseur Schéma & PCB KiCad 6+** : rendu vectoriel fluide, couches cuivre/sérigraphie/masque, labels PCB HiDPI en `dp` à densité configurable (`Discrète` / `Standard` / `Complète`), vue Recto/Verso avec redressement des textes, rotation par pas de 90°, inspecteur de brochage partagé et inspection de nets/composants.
 - **Bibliothèque & Composants** : vue unifiée (Symboles • Empreintes • Modèles 3D) avec comparateur d'empreintes 2D superposées/côte à côte et résolveur intelligent des familles de composants 3D.
 - **Vue 3D (.wrl / .glb)** : inspection 3D de la carte avec perçages et découpes réelles (OpenGL ES sur Android, Skia/Skiko sur Windows), et génération procédurale de +16 familles de composants.
 - **Banc de test & Simulation électrique** : analyse d'alimentation (FAST_MNA + ngspice natif), carte thermique des tensions, badges de tension, sonde interactive et oscilloscope.
 - **Centre de Diagnostic Global & Observabilité** : console de diagnostic 100 % locale (Android & Windows) avec tampon circulaire de 100 événements, filtrage par sévérité, censure automatique des chemins personnels (`/sdcard/`, `C:\Users\...`), copie rapide et signalement automatisé d'Issues GitHub pré-remplies et sécurisées.
-- **Personnalisation & Export** : support bilingue (Français/Anglais), thèmes dynamiques (Clair/Sombre), UI adaptative multi-formats (Mobiles, Tablettes, PC), et sauvegarde/restauration de profils (JSON).
-- **100 % local & sans télémétrie** : vos fichiers KiCad ne quittent jamais votre appareil et ne sont jamais modifiés en place.
+- **Personnalisation & Export** : support bilingue (Français/Anglais), thèmes dynamiques (Clair / Sombre / **Hybride**), UI adaptative multi-formats (Mobiles, Tablettes, PC), et sauvegarde/restauration de profils (JSON).
+- **100 % local & compteur communautaire anonyme (opt-in)** : vos fichiers KiCad ne quittent jamais votre appareil et ne sont jamais modifiés en place. Un compteur communautaire anonyme est proposé en **opt-in** (désactivé par défaut — zéro trafic réseau tant qu'il n'est pas activé) : au maximum 1 ping/24 h via hash `SHA-256` mensuel rotatif, aucune adresse IP stockée, aucun GPS, aucun nom de fichier KiCad, k-anonymité ≥ 5 appareils par pays, et consentement strictement local exclu des imports/exports de profil et sauvegardes Android.
 
 ---
 

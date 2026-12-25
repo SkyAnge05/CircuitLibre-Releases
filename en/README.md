@@ -16,13 +16,13 @@
 
 ## Key Features
 
-- **KiCad 6+ Schematic & PCB Viewer**: Smooth vector rendering, copper/silkscreen/mask layers, Front/Back view with text flipping, 90° rotation step, and net & component inspection.
+- **KiCad 6+ Schematic & PCB Viewer**: Smooth vector rendering, copper/silkscreen/mask layers, HiDPI screen-dp PCB net labels with configurable density (`Discrete` / `Standard` / `Complete`), Front/Back view with text flipping, 90° rotation step, shared pinout conflict inspector, and net & component inspection.
 - **Component Library & 2D Footprint Comparator**: Unified view (Symbols • Footprints • 3D Models) with side-by-side & overlay 2D footprint comparator, and smart 3D component family resolver.
 - **3D Board View (.wrl / .glb)**: 3D board inspection with real drill holes and cutouts (OpenGL ES on Android, Skia/Skiko on Windows), featuring a procedural 3D model generator for 16+ component families.
 - **Test Bench & Electrical Simulation**: Power supply analysis (FAST_MNA + native ngspice), voltage heatmaps, inline voltage badges, interactive probe & oscilloscope.
-- **Global Diagnostic Center & Privacy**: 100% local diagnostic console (Android & Windows) with a 100-event circular buffer, severity filtering, automatic sanitization of personal paths (`/sdcard/`, `C:\Users\...`), fast copy, and automated pre-filled, secure GitHub Issue reporting. Zero telemetry & local privacy guaranteed.
-- **Customization & Export**: Bilingual support (French/English), dynamic themes (Light/Dark), 4 adaptive layouts (Phone Portrait, Phone Landscape, Tablet, Desktop), and JSON profile backup/restore.
-- **100% Local & Telemetry-Free**: Your KiCad files never leave your device and are never modified in place.
+- **Global Diagnostic Center & Privacy**: 100% local diagnostic console (Android & Windows) with a 100-event circular buffer, severity filtering, automatic sanitization of personal paths (`/sdcard/`, `C:\Users\...`), fast copy, and automated pre-filled, secure GitHub Issue reporting.
+- **Customization & Export**: Bilingual support (French/English), dynamic themes (Light / Dark / **Hybrid**), 4 adaptive layouts (Phone Portrait, Phone Landscape, Tablet, Desktop), and JSON profile backup/restore.
+- **100% Local & Opt-in Anonymous Telemetry**: Your KiCad files never leave your device and are never modified in place. An anonymous community counter is strictly **opt-in** (disabled by default — zero network traffic unless enabled): at most 1 ping/24h using a monthly rotating `SHA-256` hash, no IP address stored, no GPS, no KiCad filename or content, k-anonymity ≥ 5 devices per country, and strictly local consent excluded from JSON profile export/import and Android backups.
 
 ---
 
