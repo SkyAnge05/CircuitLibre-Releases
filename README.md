@@ -1,41 +1,41 @@
-# CircuitLibre — Releases officielles (Android & Windows)
+# CircuitLibre — Official Releases (Android & Windows)
 
-[![Language](https://img.shields.io/badge/language-English-blue.svg)](./en/README.md)
+[![Language](https://img.shields.io/badge/language-Français-blue.svg)](./fr/README.md)
 
-Version publiée : `v0.14.2` — Android (`versionCode 48`) et Windows (`CircuitLibre-0.14.2.msi`).
+Published version: `v0.14.2` — Android (`versionCode 48`) and Windows (`CircuitLibre-0.14.2.msi`).
 
-CircuitLibre est une application locale de visualisation, d'inspection et de simulation électronique pour les projets KiCad 6+ (`.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_prl`) sur Android et Windows Desktop.
+CircuitLibre is a local viewer, inspector, and circuit simulator for KiCad 6+ projects (`.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_prl`) on Android and Windows Desktop.
 
-- Télécharger la dernière version : [GitHub Releases](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest)
-- Signaler un bug ou proposer une amélioration : [Ouvrir une issue](https://github.com/SkyAnge05/CircuitLibre-Releases/issues)
-- Politique de sécurité et confidentialité : [SECURITY.md](./SECURITY.md)
-- Attributions et licences tierces : [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
-- Historique des versions : [CHANGELOG.md](./CHANGELOG.md)
+- Download latest release: [GitHub Releases](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest)
+- Report a bug or request a feature: [Open an Issue](https://github.com/SkyAnge05/CircuitLibre-Releases/issues)
+- Security and privacy policy: [SECURITY.md](./en/SECURITY.md)
+- Third-party notices and licenses: [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)
+- Release history: [CHANGELOG.md](./CHANGELOG.md)
 
-## Fonctionnalités
+## Key features
 
-- **Schéma et PCB KiCad 6+** : rendu vectoriel des couches cuivre, sérigraphie et masque, labels de nets PCB HiDPI en `dp` à densité réglable (`Discrète`, `Standard`, `Complète`), vue recto/verso avec redressement des textes, rotation par pas de 90°, inspecteur de brochage et inspection des nets et composants.
-- **Bibliothèque et empreintes** : vue regroupant symboles, empreintes et modèles 3D, comparateur d'empreintes 2D (superposé ou côte à côte) et association automatique des familles de composants 3D.
-- **Vue 3D (`.wrl` / `.glb`)** : affichage de la carte avec perçages et découpes réelles (OpenGL ES sur Android, Skia/Skiko sur Windows) et génération procédurale pour plus de 16 familles de composants.
-- **Simulation électrique** : analyse d'alimentation (`FAST_MNA` et `ngspice` natif), carte thermique et badges de tension, sonde interactive et oscilloscope.
-- **Diagnostic local** : console de diagnostic locale (Android et Windows) avec tampon circulaire de 100 événements, filtre par sévérité, masquage automatique des chemins personnels (`/sdcard/`, `C:\Users\...`), copie rapide et ouverture d'issues GitHub pré-remplies.
-- **Interface et profils** : français et anglais, thèmes Clair, Sombre et Hybride, mise en page adaptée aux téléphones, tablettes et PC, et import/export de profils en JSON.
-- **Confidentialité et compteur communautaire (opt-in)** : vos fichiers KiCad restent sur votre appareil et ne sont jamais modifiés en place. Un compteur communautaire anonyme est proposé en opt-in, désactivé par défaut et sans trafic réseau tant que vous ne l'activez pas. S'il est activé, l'app envoie au plus un ping par 24 h avec un hash `SHA-256` renouvelé chaque mois, sans adresse IP stockée, sans GPS et sans nom de fichier KiCad. Les statistiques par pays ne s'affichent qu'à partir de 5 appareils (k-anonymité), et le consentement reste local (exclu des imports/exports JSON et des sauvegardes Android).
+- **KiCad 6+ schematic and PCB viewer**: Vector rendering for copper, silkscreen, and mask layers, HiDPI screen-dp PCB net labels with configurable density (`Discrete`, `Standard`, `Complete`), front/back flip with readable text orientation, 90° rotation steps, pinout conflict inspector, and net/component inspection.
+- **Component library and 2D footprint comparator**: Unified view of symbols, footprints, and 3D models, side-by-side and overlay 2D footprint comparison, and automatic 3D component family matching.
+- **3D board view (`.wrl` / `.glb`)**: 3D inspection with real drill holes and cutouts (OpenGL ES on Android, Skia/Skiko on Windows) and a procedural generator for 16+ component families.
+- **Electrical simulation**: Power supply analysis (`FAST_MNA` and native `ngspice`), voltage heatmaps, inline voltage badges, interactive probe, and oscilloscope.
+- **Local diagnostics**: Local diagnostic console on Android and Windows with a 100-event circular buffer, severity filters, automatic scrubbing of personal paths (`/sdcard/`, `C:\Users\...`), quick copy, and pre-filled GitHub issue reporting.
+- **Interface and profiles**: English and French UI, Light, Dark, and Hybrid themes, layouts for phone portrait, phone landscape, tablet, and desktop, plus JSON profile export/import.
+- **Local-first and opt-in community counter**: Your KiCad files stay on your device and are never modified in place. An anonymous community counter is opt-in and off by default, with zero network traffic unless you turn it on. When enabled, it sends at most one ping per 24 hours with a monthly rotating `SHA-256` hash, no stored IP address, no GPS, and no KiCad filenames or contents. Country totals require at least 5 devices (k-anonymity), and your consent stays local (excluded from JSON profile export/import and Android backups).
 
 ## Installation
 
 ### Android (`.apk`)
-1. Téléchargez le fichier `.apk` depuis la [dernière release](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest).
-2. Ouvrez le fichier sur votre appareil Android et autorisez l'installation depuis cette source si demandé.
-3. Pour les mises à jour suivantes, passez par **Paramètres → Vérifier les mises à jour** dans l'application (vérification manuelle uniquement).
+1. Download the `.apk` file from the [latest release](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest).
+2. Open the file on your Android device and allow installation from this source if prompted.
+3. For future updates, use **Settings → Check for Updates** inside the app (manual check only).
 
 ### Windows Desktop (`.msi`)
-1. Téléchargez l'installateur `.msi` depuis la [dernière release](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest).
-2. Lancez l'installateur et suivez les étapes à l'écran.
+1. Download the `.msi` installer from the [latest release](https://github.com/SkyAnge05/CircuitLibre-Releases/releases/latest).
+2. Run the installer and follow the on-screen steps.
 
-## Licences
+## Licensing
 
-- Ce dépôt public héberge la documentation utilisateur, le suivi des bugs et les binaires officiels de CircuitLibre. Le code source et les binaires sont sous licence PolyForm Noncommercial 1.0.0 ; la documentation et les exemples sont sous CC BY-NC 4.0.
-- Les binaires sont gratuits pour un usage personnel, étudiant, éducatif ou non commercial. Tout usage commercial nécessite l'autorisation préalable de l'auteur (Nelen Nathan · `@SkyAnge05`).
-- Les bibliothèques open-source embarquées (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) restent soumises à leurs licences respectives, détaillées dans [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
-- CircuitLibre n'est affilié ni à KiCad ni à aucune application commerciale tierce.
+- This public repository hosts user documentation, issue tracking, and official binaries for CircuitLibre. Source code and binaries use the PolyForm Noncommercial 1.0.0 license; documentation and examples use CC BY-NC 4.0.
+- Binaries are free for personal, student, educational, and non-commercial use. Commercial use requires prior authorization from the author (Nelen Nathan · `@SkyAnge05`).
+- Embedded open-source libraries (`ngspice`, `libsndfile`, `libsamplerate`, `libc++`, Kotlin, Jetpack Compose, Compose Multiplatform, etc.) remain under their own licenses, listed in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
+- CircuitLibre is not affiliated with KiCad or any third-party commercial application.
