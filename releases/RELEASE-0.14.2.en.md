@@ -1,46 +1,38 @@
-# CircuitLibre v0.14.2 Release Report
+# Release Notes — CircuitLibre v0.14.2
 
-🌐 **Language / Langue :** [🇬🇧 English](./RELEASE-0.14.2.en.md) | [🇫🇷 Lire en Français](./RELEASE-0.14.2.md)
+Language / Langue: [English](./RELEASE-0.14.2.en.md) | [Français](./RELEASE-0.14.2.md)
 
 **Version:** 0.14.2  
-**Version Code:** 48  
+**Version code:** 48  
 **Date:** December 26, 2026  
-**License:** PolyForm Noncommercial 1.0.0 (source & binaries) · CC BY-NC 4.0 (documentation & examples)
+**License:** PolyForm Noncommercial 1.0.0 (source and binaries) · CC BY-NC 4.0 (documentation and examples)
 
----
+## 1. Changes in v0.14.2
 
-## 1. What's New & Improvements (`v0.14.2`)
+### 2D PCB rendering (Android and Windows)
+- Tracks narrower than `2.0 dp` (`trackDp < 2.0`) and pads smaller than `18.0 dp` (`padMinDimDp < 18.0`) are now skipped before net-label layout, cutting per-frame allocations on dense boards such as HackRF One.
+- `BoardCanvas` and `DesktopBoardCanvas` now reuse scratch buffers (`netLabelInputsBuffer` and `gridPointsHolder`) across redraws.
 
-This stabilization release improves 2D PCB rendering fluidity, Android UI responsiveness, and KiCad parser robustness:
+### Android stability
+- `analyzePower()` and `simulateTransientForNet()` now run on `Dispatchers.Default` inside `ViewerViewModel.recomputePower()`, matching Windows Desktop and keeping heavy work off the UI thread.
+- Rapid updates cancel the in-flight job (`powerJob`), check `powerGeneration` and `projectEpoch` before applying results, and rethrow `CancellationException`.
 
-### ⚡ 2D PCB Fluidity (Android & Windows Desktop)
-- **Zero-allocation net-label pre-filtering:** Sub-threshold tracks (`trackDp < 2.0`) and pads (`padMinDimDp < 18.0`) are skipped before label layout, removing per-frame allocation churn on dense boards (e.g. HackRF One).
-- **Reusable draw buffers:** Cached scratch buffers (`netLabelInputsBuffer`, `gridPointsHolder`) across `BoardCanvas` and `DesktopBoardCanvas`.
+### KiCad parser
+- `KiCadParser` in `:core` is split into four internal modules (`KiCadParserContext`, `KiCadSchematicConnectivity`, `KiCadBoardParser`, `KiCadSchematicParser`) with no change to the public API.
+- Schematic wire connectivity now uses a `4 mm` spatial grid capped at `256` cells per segment (`overflowWireSegments`) to prevent CPU and memory spikes on crafted inputs while keeping deterministic net IDs (`N1`, `N2`…).
+- Local absolute paths left in older Markdown docs were replaced with relative paths.
 
-### 🧵 Android Stability & Anti-ANR
-- **Off-UI-thread power analysis:** Moved `analyzePower()` and `simulateTransientForNet()` onto `Dispatchers.Default` in `ViewerViewModel.recomputePower()` (matching Windows Desktop behavior).
-- **Race-condition protection:** Added `powerJob` cancellation, `powerGeneration` + `projectEpoch` guards, and explicit `CancellationException` rethrow.
+## 2. Verification
 
-### 🧩 KiCad Parser Refactor & Hardening (F6)
-- **Modular `:core` architecture:** Split `KiCadParser` into cohesive modules (`KiCadParserContext`, `KiCadSchematicConnectivity`, `KiCadBoardParser`, `KiCadSchematicParser`) while keeping full public API compatibility.
-- **Anti-DoS / anti-OOM `4 mm` spatial grid:** Accelerated schematic wire connectivity with a hard `256`-cell cap per segment (`overflowWireSegments`) and deterministic net ID assignment (`N1`, `N2`…).
-- **Repository hygiene:** Cleaned local absolute paths from historical Markdown documentation.
+- [x] `:core` unit tests: 278 / 278 PASS
+- [x] `:app` unit tests: 82 / 82 PASS
+- [x] `:desktop` JVM tests: 30 / 30 PASS
+- [x] Total: 390 / 390 PASS (0 failures)
+- [x] Android build (`:app:assembleDebug` and `:app:assembleRelease`): PASS (`CircuitLibre-0.14.2-release.apk`)
+- [x] Windows packaging (`:desktop:packageMsi`): PASS (`CircuitLibre-0.14.2.msi`)
 
----
+## 3. Published files
 
-## 2. Validation & Quality Metrics
-
-* [x] **`:core` Unit Tests:** 278 / 278 PASS
-* [x] **`:app` Unit Tests:** 82 / 82 PASS
-* [x] **`:desktop` JVM Tests:** 30 / 30 PASS
-* [x] **Total Test Suite:** 390 / 390 PASS (0 failures, 0 regressions)
-* [x] **Android Build (`:app:assembleDebug` / `:app:assembleRelease`):** PASS (`CircuitLibre-0.14.2-release.apk`)
-* [x] **Windows Packaging (`:desktop:packageMsi`):** PASS (`CircuitLibre-0.14.2.msi`)
-
----
-
-## 3. Deliverables & Artifacts
-
-* Signed Android APK: `CircuitLibre-0.14.2-release.apk` (`v0.14.2`, `versionCode 48`)
-* Windows Installer: `CircuitLibre-0.14.2.msi`
-* Verification Checksums: `SHA256SUMS.txt`
+- Signed Android APK: `CircuitLibre-0.14.2-release.apk` (`v0.14.2`, `versionCode 48`)
+- Windows installer: `CircuitLibre-0.14.2.msi`
+- SHA-256 checksums: `SHA256SUMS.txt`
