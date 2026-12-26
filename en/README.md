@@ -2,7 +2,7 @@
 
 [![Language](https://img.shields.io/badge/language-Français-blue.svg)](../README.md)
 
-**Published Version: `v0.14.0`** — Android (`versionCode 46`) and Windows (`CircuitLibre-0.14.0.msi`).
+**Published Version: `v0.14.2`** — Android (`versionCode 48`) and Windows (`CircuitLibre-0.14.2.msi`).
 
 **CircuitLibre** is a **100% local** electronic inspection, schematic visualization, 2D/3D PCB viewing, SPICE simulation, and BOM tool for **KiCad 6+** projects (`.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_prl`) on **Android** and **Windows Desktop**.
 
